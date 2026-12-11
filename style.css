@@ -1,10 +1,19 @@
-.background{
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+html {
+    -webkit-text-size-adjust: 100%;
+}
+
+.background {
     background-image: url(snoopy_BG_Noel.jpg);
     background-size: cover;
+    background-position: center top;
     background-repeat: no-repeat;
     background-attachment: fixed;
     margin: 0;
-    min-height: 100em;
+    min-height: 100vh;
 }
 
 .trans {
@@ -13,36 +22,98 @@
 }
 
 .BigBox_1 {
+    width: 100%;
     max-width: 60em;
     margin: 0 auto;
+    padding: 0 1em;
     align-content: center;
 }
 
 .box_1 {
     display: grid;
+    grid-template-columns: 1fr;
+    gap: 1em;
     border-collapse: collapse;
 }
 
 .Titre {
-    box-sizing: 100% auto;
     background-color: rgba(9, 82, 40, 0.75);
     border-radius: 1em;
+    padding: 0.5em 1em;
 }
 
-h1{
-    color:whitesmoke;
+h1 {
+    color: whitesmoke;
     text-align: center;
+    font-size: clamp(1.5rem, 5vw, 2.5rem);
+    overflow-wrap: break-word;
 }
 
 .bloc {
-    box-sizing: 100% auto;
     background-color: rgba(9, 82, 40, 0.75);
     border-radius: 1em;
     text-indent: 1em;
+    padding: 0 1em 1em;
+    color: whitesmoke;
+    overflow-wrap: break-word;
 }
 
-h2{
+h2 {
     padding-top: 1em;
     text-indent: 2em;
-    color:whitesmoke;
+    color: whitesmoke;
+    font-size: clamp(1.2rem, 4vw, 1.75rem);
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+.cadeau {
+    display: block;
+    margin: 0 auto;
+    width: 100%;
+    max-width: 20em;
+    height: auto;
+}
+
+/* Tablettes */
+@media (max-width: 768px) {
+    .trans {
+        min-height: 3em;
+    }
+
+    .BigBox_1 {
+        padding: 0 0.75em;
+    }
+}
+
+/* Téléphones */
+@media (max-width: 480px) {
+    .background {
+        /* "fixed" est mal supporté sur mobile (iOS notamment) */
+        background-attachment: scroll;
+    }
+
+    .trans {
+        min-height: 1.5em;
+    }
+
+    .BigBox_1 {
+        padding: 0 0.5em;
+    }
+
+    .Titre,
+    .bloc {
+        border-radius: 0.75em;
+    }
+
+    h2 {
+        text-indent: 1em;
+    }
+
+    .cadeau {
+        max-width: 80%;
+    }
 }

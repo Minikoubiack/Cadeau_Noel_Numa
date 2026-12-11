@@ -7,6 +7,11 @@
     min-height: 100em;
 }
 
+.trans {
+    background-color: transparent;
+    min-height: 6em;
+}
+
 .BigBox_1 {
     max-width: 60em;
     margin: 0 auto;
@@ -27,4 +32,17 @@
 h1{
     color:whitesmoke;
     text-align: center;
+}
+
+.bloc {
+    box-sizing: 100% auto;
+    background-color: rgba(9, 82, 40, 0.75);
+    border-radius: 1em;
+    text-indent: 1em;
+}
+
+h2{
+    padding-top: 1em;
+    text-indent: 2em;
+    color:whitesmoke;
 }

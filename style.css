@@ -78,6 +78,18 @@ img {
     height: auto;
 }
 
+.texte {
+    margin: 2em 1em;
+    color: whitesmoke;
+    font-size: clamp(1rem, 2vw, 1rem);
+    text-align: center;
+}
+
+h5 {
+    text-align: center;
+    font-size: clamp(1.1rem, 3vw, 1.5rem);
+}
+
 /* Tablettes */
 @media (max-width: 768px) {
     .trans {
